@@ -1,23 +1,69 @@
-<h1 align="center">Hi, I'm Sagar Chaudhary 👋</h1>
+# Hi there, I'm Sagar Chaudhary 👋
 
-<p align="center"><strong>PHP &amp; Laravel Developer</strong> · Building practical web applications</p>
+<div align="center">
+  
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Web+Developer;PHP+%26+Laravel+Enthusiast;Building+Real-World+Projects;Always+Learning+New+Things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22)](https://git.io/typing-svg)
 
-## About
+</div>
 
-I build web applications with PHP, Laravel, and MySQL. I enjoy turning ideas into useful projects and continuing to grow as a developer.
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-## Featured Projects
+---
 
-| Project | What it is |
-| --- | --- |
-| [Rental](https://github.com/chaudharysagar9812-cyber/Rental) | PHP/MySQL marketplace for renting and reselling items. |
-| [Laravel_Project](https://github.com/chaudharysagar9812-cyber/Laravel_Project) | Laravel ecommerce project. |
-| [Forest-Management-System](https://github.com/chaudharysagar9812-cyber/Forest-Management-System) | Forest management system. |
+## 👨‍💻 About Me
 
-## Tech Stack
+- 🌱 Currently learning and building web applications with **PHP, Laravel & MySQL**
+- 💻 Passionate about **Web Development** and creating practical solutions
+- 🚀 Building real-world projects and publishing them on GitHub
+- 🎯 Goal: Grow as a professional developer and contribute to meaningful projects
 
-`PHP` · `Laravel` · `MySQL` · `CSS`
+## 🧰 Tech Stack
 
-## Connect
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,javascript,html,css,bootstrap,mysql,git,github,vscode" />
+  </a>
+</p>
 
-[GitHub](https://github.com/chaudharysagar9812-cyber)
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=chaudharysagar9812-cyber&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaudharysagar9812-cyber&theme=radical&hide_border=true&layout=compact" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chaudharysagar9812-cyber&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+## 📈 Activity Graph
+
+[![Sagar's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=chaudharysagar9812-cyber&theme=react-dark&hide_border=true)](https://github.com/chaudharysagar9812-cyber)
+
+---
+
+## 🔗 Connect With Me
+
+<p align="center">
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/chaudharysagar9812-cyber">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=chaudharysagar9812-cyber&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
+</p>
+
+⭐ **From [Sagar Chaudhary](https://github.com/chaudharysagar9812-cyber)**

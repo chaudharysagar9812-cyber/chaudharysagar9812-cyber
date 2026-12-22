@@ -21,10 +21,19 @@
 
 ## 👨‍💻 About Me
 
+- 🌍 Based in **Nepal**
 - 🌱 Currently learning and building web applications with **PHP, Laravel & MySQL**
-- 💻 Passionate about **Web Development** and creating practical solutions
-- 🚀 Building real-world projects and publishing them on GitHub
-- 🎯 Goal: Grow as a professional developer and contribute to meaningful projects
+- 💻 Passionate about creating practical, real-world web solutions
+- 🚀 Building projects and publishing them on GitHub
+- 🎯 Goal: Grow as a professional full-stack developer
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Rental & Resell](https://github.com/chaudharysagar9812-cyber/Rental) | Marketplace for renting and reselling items in Nepal with bookings, purchase requests, and admin moderation. | PHP, MySQL, Bootstrap |
+| [Forest Management System](https://github.com/chaudharysagar9812-cyber/Forest-Management-System) | Web-based system for managing forest records and user-submitted issue reports with an admin panel. | PHP, MySQL, CSS |
+| [Laravel E-commerce Project](https://github.com/chaudharysagar9812-cyber/Laravel_Project) | E-commerce web application built with Laravel. | Laravel, PHP, MySQL |
 
 ## 🧰 Tech Stack
 
@@ -60,6 +69,12 @@
   <a href="https://github.com/chaudharysagar9812-cyber">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <!-- LinkedIn भए तलको comment हटाएर link राख्नुहोस् -->
+  <!--
+  <a href="https://linkedin.com/in/your-linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  -->
 </p>
 
 <p align="center">
